@@ -1,44 +1,56 @@
-[![Create Release](https://github.com/Edx-X11/website-project/actions/workflows/Release.yml/badge.svg)](https://github.com/Edx-X11/website-project/actions/workflows/Release.yml)[![CodeQL](https://github.com/Edx-X11/website-project/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/Edx-X11/website-project/actions/workflows/github-code-scanning/codeql)
-# [Click here](https://edx-x11.github.io/website-project/contact.html) to go to the github page for this!
+# Maddie/Matta (E_DX): portfolio and wiki
 
-# Website project
-The website features several sections, including a homepage, projects page, about us page, contact page, and a thank you page for submitting inquiries.
+My portfolio website: the projects I build and maintain, and a wiki with the long version of each one. It's themed with [E_DX Rose](https://github.com/Edx-X11/E_DX-Rose).
 
-# Table of Contents
-1 Introduction
-2. Features
-3. Installation
-4. Usage
-5. Contributing
-6. License
+**Live site:** [edx-x11.github.io/EDX-X11---My-Portfolio-](https://edx-x11.github.io/EDX-X11---My-Portfolio-/)
 
-# Introduction
-This website serves as an online platform for sharing information about our project and its activities. It aims to engage visitors by providing valuable content, showcasing projects, and offering a means of contact for inquiries.
+## What's here
 
-# Features
-1. Homepage: Introduces visitors to the project and its offerings.
-2. Projects Page: Highlights various projects and initiatives undertaken by the team.
-3. About Us Page: Provides information about the teams history, mission, and team.
-4. Contact Page: Allows visitors to get in touch with the team by filling out a contact form.
-5. Thank You Page: Displays a message of appreciation after submitting a contact form.
+| Path | What it is |
+|---|---|
+| `site/content/projects.toml` | Every project on the home page: summary, platforms, stack, screenshot and links |
+| `site/content/wiki/*.md` | The wiki pages, in Markdown with a short header |
+| `site/static/` | The stylesheet, script, fonts and images |
+| `site/build.py` | Builds the site into `_site/` |
+| `site/check.py` | Checks a build: links, anchors, alt text, titles and the search index |
+| `.github/workflows/pages.yml` | Builds, checks and publishes the site |
 
-# Installation
-Clone the repository to your local machine:
+The site is plain HTML, CSS and a little JavaScript, with no framework. It works without JavaScript; the script only adds wiki search, copy buttons and the "On this page" highlight.
 
-git clone https://github.com/Edx-X11/website-project/
-Navigate to the project directory:
+## Editing
 
-cd website-project
-# usage 
-Open the index.html file in your web browser to view the homepage.
-Navigate through the different pages using the navigation links provided.
-Fill out the contact form on the contact page to submit inquiries.
-Upon submission, you will be redirected to the thank you page.
+**Add or change a wiki page.** Edit or add a file in `site/content/wiki/`. Each page starts with a header:
 
-# Contributing
-Contributions are welcome! If you'd like to contribute to the project, please feel free
-This project is licensed under the MIT License. You are free to modify and distribute the code for personal and commercial use.
+```markdown
+---
+title: Page title
+section: Projects        # Start here, Projects or Engineering
+order: 18                # position within its section
+project: edx-quill       # optional: shows that project's facts and screenshot
+summary: One sentence shown under the title, in search and in link previews.
+---
+```
 
-![image](https://github.com/Edx-X11/website-project/assets/142403504/5b6bf5e8-9819-42e6-a994-961ef335aff2)
+**Add a project.** Add a `[[project]]` block to `projects.toml`, and a wiki page with the same `slug`. Set `featured = true` to show it with a screenshot on the home page. The build refuses a project without a wiki page.
 
-# you can edit as you see fit
+**Release numbers** come from each repository's newest GitHub release at build time. The site rebuilds every night, so new releases appear without a commit.
+
+## Building it yourself
+
+You need Python 3.11 or newer and the `markdown` package:
+
+```bash
+pip install markdown
+python3 site/build.py              # builds _site/, looking up releases on GitHub
+python3 site/build.py --offline    # uses the release numbers in projects.toml instead
+python3 site/check.py _site
+python3 -m http.server -d _site    # then open http://localhost:8000
+```
+
+## Publishing
+
+Every push to `main` builds, checks and publishes the site to GitHub Pages. Pull requests are built and checked, but not published. In the repository's **Settings → Pages**, the source must be **GitHub Actions**.
+
+## Licence
+
+The code is MIT licensed (see [LICENSE](LICENSE)). The fonts are under the SIL Open Font License, with their licence files in `site/static/fonts/`. Screenshots are from my own projects.

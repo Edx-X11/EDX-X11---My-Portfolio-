@@ -42,19 +42,15 @@ A downloaded copy of EDX Quill checks for a new version once a day. It downloads
 
 ## App stores and package managers
 
-After each release, a workflow writes the listing for each store from that release's files and checksums. It then installs the result on a real system before publishing:
+After each release, a workflow writes the listing for each store from that release's files and checksums, and installs the result on a real system before publishing it:
 
-| Store | How it's published |
-|---|---|
-| Homebrew | a cask in my own tap, `edx-x11/tap` |
-| winget | a pull request to Microsoft's package repository, opened automatically |
-| Flathub | a manifest pinned to the release tag, built by Flathub itself |
-| Snap Store | an upload of the tested snap |
-| AUR | a `PKGBUILD` built and installed in an Arch container |
-| VCC | a VPM listing on GitHub Pages ([EDX Live Weather](edx-live-weather.html)) |
-| Firefox add-ons | a copy signed by Mozilla with each release ([EDX Live Weather](edx-live-weather.html)'s extension) |
+| Store | How it's published | Status |
+|---|---|---|
+| Homebrew | a cask in my own tap, `edx-x11/tap` | live |
+| VCC | a VPM listing on GitHub Pages ([EDX Live Weather](edx-live-weather.html)) | live |
+| winget | a pull request to Microsoft's package repository, opened automatically | waiting for Microsoft's review |
 
-Homebrew and VCC are live. The winget listing is waiting for Microsoft's review, and Flathub, the Snap Store and the AUR are next.
+The Flatpak, snap and browser extension come as files with each release, tested before they're published.
 
 ## Documentation with every project
 

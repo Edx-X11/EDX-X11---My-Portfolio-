@@ -25,7 +25,7 @@ I'm Maddie, also Matta, and E_DX online: a developer in Glasgow. I build open-so
 | Desktop | Swing, jpackage, Tauri, Windows Terminal integration |
 | VRChat and Unity | UdonSharp, VRChat SDK, VCC and VPM packages |
 | Minecraft | Fabric, Quilt and NeoForge mods, Paper servers, data packs |
-| Delivery | GitHub Actions, GitHub Pages, Homebrew, winget, Flatpak, Snap, the AUR, Docker |
+| Delivery | GitHub Actions, GitHub Pages, Homebrew, winget, VCC packages, Flatpak and snap packages, Docker |
 | Platforms | Arch Linux with KDE Plasma, Windows, macOS |
 
 ## Get in touch

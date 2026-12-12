@@ -42,6 +42,6 @@ Java is bundled with every package except the `.jar`, built with `jpackage`. Bef
 
 ## Links
 
-- [Website](https://edx-x11.github.io/EDX-Quill/)
+- [Website](https://quill.etworks.xyz/)
 - [Source code](https://github.com/Edx-X11/EDX-Quill)
 - [EDX Quill's own wiki](https://github.com/Edx-X11/EDX-Quill/wiki), with install guides for each system

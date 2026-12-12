@@ -14,6 +14,7 @@ RBI Archive (`rbi`) is a command-line tool for people who keep many small projec
 - **Surveys Minecraft seeds** with Minecraft's own structure-placement algorithm: nearest structures for 15 structure types, slime chunks, witch-hut clusters, multi-condition seed search and SVG maps.
 - **Checks VRChat and Unity world projects.** It finds UdonSharp methods that any player can trigger over the network, editor tools that set fields that don't exist, broken `.meta` GUID references, texture sets and OBJ meshes.
 - **Packs verified bundles.** A `.rbicrate` is a zip with a manifest holding a SHA-256 for every file. Unpacking stops if anything has changed, and double-clicking one opens it on Windows and KDE.
+- **Shows live weather** with `rbi weather`: the [EDX Live Weather](edx-live-weather.html) board's 48 places and colours in the terminal, with a 3-day forecast.
 - **Prints system information** with `rbi baafetch`, the [Gromfetch](gromfetch.html) idea built in.
 
 ## How it's built

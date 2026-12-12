@@ -464,6 +464,10 @@ def build(out: Path, base_url: str, offline: bool) -> None:
     shutil.copytree(SITE / "static", out / "static")
 
     base_url = base_url.rstrip("/") + "/"
+    # GitHub Pages can report http:// for a custom domain until its certificate is ready; the site is always
+    # served over HTTPS, so its links and link previews should say so
+    if base_url.startswith("http://") and not re.match(r"http://(localhost|127\.0\.0\.1)(:|/)", base_url):
+        base_url = "https://" + base_url[len("http://"):]
     (out / "index.html").write_text(frame(
         title=NAME, description=DESCRIPTION, body=home(projects), root="", current="home",
         canonical=base_url, site_url=base_url), encoding="utf-8")

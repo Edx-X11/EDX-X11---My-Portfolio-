@@ -141,7 +141,7 @@ def plain_text(fragment: str) -> str:
 # ---------------------------------------------------------------- shared page frame
 
 def frame(*, title: str, description: str, body: str, root: str, current: str, canonical: str,
-          site_url: str, base: str | None = None) -> str:
+          site_url: str, base: str | None = None, jsonld: str = "") -> str:
     """root is the path back to the site's top ('' or '../')."""
     nav = [("index.html#work", "Work", "work"), ("wiki/index.html", "Wiki", "wiki"),
            ("wiki/about.html", "About", "about"), ("index.html#contact", "Contact", "contact")]
@@ -172,7 +172,7 @@ def frame(*, title: str, description: str, body: str, root: str, current: str, c
 <link rel="stylesheet" href="{root}static/site.css">
 <script>document.documentElement.classList.add("js")</script>
 <script src="{root}static/site.js" defer></script>
-</head>
+{jsonld}</head>
 <body data-root="{root}">
 <a class="skip" href="#main">Skip to the content</a>
 <header class="top">
@@ -279,6 +279,30 @@ def fetch_card(projects: list[dict]) -> str:
     <p class="blocks" aria-hidden="true">{blocks}</p>
   </div>
 </figure>"""
+
+
+def person_jsonld(projects: list[dict], base_url: str) -> str:
+    """Who this site is about, and what they make, in the form search engines read (schema.org)."""
+    data = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "Person", "@id": base_url + "#me", "name": "Maddie/Matta", "alternateName": ["Maddie", "Matta", "E_DX", "Edx-X11"],
+             "jobTitle": "Software developer", "url": base_url, "image": base_url + "static/img/og.png",
+             "email": "mailto:" + EMAIL, "address": {"@type": "PostalAddress", "addressLocality": "Glasgow", "addressCountry": "GB"},
+             "knowsAbout": ["Linux", "VRChat", "Minecraft", "Java", "Python", "C", "UdonSharp"],
+             "sameAs": [GITHUB]},
+            {"@type": "WebSite", "@id": base_url + "#site", "name": f"{NAME} ({HANDLE})", "url": base_url,
+             "author": {"@id": base_url + "#me"}},
+            {"@type": "ItemList", "name": "Projects", "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "item": {
+                    "@type": "SoftwareSourceCode", "name": p["name"], "description": p["summary"],
+                    "url": p.get("site") or f"https://github.com/{p['repo']}",
+                    "codeRepository": f"https://github.com/{p['repo']}",
+                    "author": {"@id": base_url + "#me"}}}
+                for i, p in enumerate(projects)]},
+        ],
+    }
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
 
 
 def home(projects: list[dict]) -> str:
@@ -470,7 +494,7 @@ def build(out: Path, base_url: str, offline: bool) -> None:
         base_url = "https://" + base_url[len("http://"):]
     (out / "index.html").write_text(frame(
         title=NAME, description=DESCRIPTION, body=home(projects), root="", current="home",
-        canonical=base_url, site_url=base_url), encoding="utf-8")
+        canonical=base_url, site_url=base_url, jsonld=person_jsonld(projects, base_url)), encoding="utf-8")
 
     search = []
     for page in pages:

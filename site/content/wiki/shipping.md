@@ -52,6 +52,7 @@ After each release, a workflow writes the listing for each store from that relea
 | Snap Store | an upload of the tested snap |
 | AUR | a `PKGBUILD` built and installed in an Arch container |
 | VCC | a VPM listing on GitHub Pages ([EDX Live Weather](edx-live-weather.html)) |
+| Firefox add-ons | a copy signed by Mozilla with each release ([EDX Live Weather](edx-live-weather.html)'s extension) |
 
 Homebrew and VCC are live. The winget listing is waiting for Microsoft's review, and Flathub, the Snap Store and the AUR are next.
 

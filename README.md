@@ -2,7 +2,7 @@
 
 My portfolio website: the projects I build and maintain, and a wiki with the long version of each one. It's themed with [E_DX Rose](https://github.com/Edx-X11/E_DX-Rose).
 
-**Live site:** [edx-x11.github.io/EDX-X11---My-Portfolio-](https://edx-x11.github.io/EDX-X11---My-Portfolio-/)
+**Live site:** [maddie.etworks.xyz](https://maddie.etworks.xyz/)
 
 ## What's here
 
@@ -50,6 +50,8 @@ python3 -m http.server -d _site    # then open http://localhost:8000
 ## Publishing
 
 Every push to `main` builds, checks and publishes the site to GitHub Pages. Pull requests are built and checked, but not published. In the repository's **Settings → Pages**, the source must be **GitHub Actions**.
+
+The site lives at **maddie.etworks.xyz**: a CNAME record for `maddie` on etworks.xyz points at `edx-x11.github.io`, and the domain is set under **Settings → Pages → Custom domain**. The build reads the address from that setting, so links, the sitemap and link previews follow it. The old `edx-x11.github.io/EDX-X11---My-Portfolio-/` address redirects here.
 
 ## Licence
 

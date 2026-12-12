@@ -5,7 +5,7 @@ Builds the portfolio website (GitHub Pages) into _site/.
   python3 site/build.py [--out _site] [--base-url URL] [--offline]
 
 --base-url  where the site is published, for the sitemap, canonical links and the 404 page
-            (default: https://edx-x11.github.io/EDX-X11---My-Portfolio-/)
+            (default: https://maddie.etworks.xyz/)
 --offline   don't ask GitHub for the newest releases; use the fallbacks in projects.toml
 
 Content:
@@ -501,7 +501,7 @@ def build(out: Path, base_url: str, offline: bool) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", default=str(ROOT / "_site"))
-    ap.add_argument("--base-url", default="https://edx-x11.github.io/EDX-X11---My-Portfolio-/")
+    ap.add_argument("--base-url", default="https://maddie.etworks.xyz/")
     ap.add_argument("--offline", action="store_true")
     a = ap.parse_args()
     build(Path(a.out), a.base_url, a.offline)

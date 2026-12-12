@@ -3,6 +3,7 @@ title: Wiki
 section: Start here
 order: 1
 summary: What's in this wiki and where to start.
+description: The portfolio wiki of Maddie/Matta (E_DX): in-depth pages on EDX Quill, RBI Archive, EDX Live Weather, EDX Screen Terminal Plus, MNH and more.
 ---
 
 This wiki is the long version of my portfolio. Every project has a page covering what it does, how it's built and how it reaches the people who use it. The engineering pages explain the habits these projects share.

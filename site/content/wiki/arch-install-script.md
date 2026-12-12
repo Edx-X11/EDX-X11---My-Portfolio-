@@ -4,6 +4,7 @@ section: Projects
 order: 15
 project: arch-install-script
 summary: A one-shot Arch Linux installer for gaming, VR and VRChat creation.
+description: E_DX's Arch Install Script: a one-shot Arch Linux installer for KDE Plasma, NVIDIA drivers, Steam, VR headsets and VRChat creation tools.
 ---
 
 A single script that turns the official Arch Linux ISO into a finished KDE Plasma desktop, ready for gaming, VR and VRChat creation. Version 3 is called *Blood Moon*, after its desktop theme. It checks the hardware first and picks drivers and audio settings to match.

@@ -4,6 +4,7 @@ section: Projects
 order: 17
 project: edx-rose
 summary: The colour theme every project here shares.
+description: E_DX Rose: a warm, dark rose colour theme for terminals, editors, desktops, Discord and Firefox, and the design system behind these projects.
 ---
 
 E_DX Rose is a warm, dark colour palette: deep rose-black backgrounds, soft blush text and signal colours named after weather. It started as the look of the EDX Live Weather board and EDX Screen Terminal Plus, and became a theme of its own. Now it covers my apps, websites (this one included), terminal, editor, desktop and Discord.

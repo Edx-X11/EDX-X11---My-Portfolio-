@@ -4,6 +4,7 @@ section: Projects
 order: 14
 project: mnh
 summary: A Discord bot and website for VRChat communities.
+description: MNH: a Discord bot and web dashboard for VRChat communities, with VRChat account linking, levels, welcomes, reaction roles and music.
 ---
 
 MNH is a Discord bot with a companion website, made for VRChat communities. It's themed with [E_DX Rose](edx-rose.html) and released under GPL-3.0.

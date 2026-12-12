@@ -4,6 +4,7 @@ section: Projects
 order: 12
 project: edx-live-weather
 summary: Live weather for VRChat worlds, with matching apps for Windows and the Linux terminal.
+description: EDX Live Weather: a free live weather board for VRChat worlds (VCC package), with matching apps for Windows, Linux, Chrome and Firefox.
 ---
 
 EDX Live Weather puts a live weather board into VRChat worlds, and the same board on a Windows desktop, in a Linux terminal and in the browser toolbar. It began as a small Python weather checker and is now a VRChat package that world creators add through VCC.

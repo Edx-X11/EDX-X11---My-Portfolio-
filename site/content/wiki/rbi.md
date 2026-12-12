@@ -4,6 +4,7 @@ section: Projects
 order: 11
 project: rbi
 summary: A single-file command-line tool for project archives, Minecraft seeds and VRChat world checks.
+description: RBI Archive (rbi): a free command-line tool to archive project folders, search Minecraft seeds, check VRChat world projects and show live weather.
 ---
 
 RBI Archive (`rbi`) is a command-line tool for people who keep many small projects across many games. It's one Java file with no dependencies beyond Java 21, plus an optional local web dashboard. It's named for RB Industries, the running joke behind my Minecraft and VRChat worlds.

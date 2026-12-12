@@ -3,6 +3,7 @@ title: How I ship software
 section: Engineering
 order: 30
 summary: Releases, installers, checksums, updates and app stores, done the same way across every project.
+description: How Maddie/Matta (E_DX) ships open-source software: automated releases, installers for Windows, macOS and Linux, checksums, updates and app stores.
 ---
 
 Code on GitHub isn't software anyone can use yet. These are the habits my projects share for getting from a commit to something people can install with confidence. [EDX Quill](edx-quill.html) follows all of them, so it's the example throughout.

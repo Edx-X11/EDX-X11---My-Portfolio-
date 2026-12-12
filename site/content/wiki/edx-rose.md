@@ -34,7 +34,7 @@ The palette has four families. Each colour has a role, so ports stay consistent.
 
 ## Rose Dawn: the light version
 
-E_DX Rose also comes in a light version, **E_DX Rose Dawn**: soft blush backgrounds, deep plum text and rose accents, made for daytime. Every colour keeps its id and its job, and only the shade changes, so anything built on the palette's roles works in both. Every text colour is at least 4.5:1 on its background, the same check as the dark palette.
+E_DX Rose also comes in a light version, **E_DX Rose Dawn**: soft blush backgrounds, deep plum text and rose accents, made for daytime. Every colour keeps its id and its job, and only the shade changes, so anything built on the palette's roles works in both. This site uses it too: it follows your browser's light or dark setting, and the sun and moon button at the top switches it. Every text colour is at least 4.5:1 on its background, the same check as the dark palette.
 
 <div class="palette">
 <div class="swatch" style="--c:#efe2e5"><b>Deep Night</b><code>#efe2e5</code><span>Outer frame, title bars</span></div>
@@ -42,11 +42,11 @@ E_DX Rose also comes in a light version, **E_DX Rose Dawn**: soft blush backgrou
 <div class="swatch" style="--c:#f5e9ec"><b>Panel</b><code>#f5e9ec</code><span>Panels, cards, sidebars</span></div>
 <div class="swatch" style="--c:#ecd9de"><b>Raised</b><code>#ecd9de</code><span>Buttons, hover, selection</span></div>
 <div class="swatch" style="--c:#dcc0c7"><b>Border</b><code>#dcc0c7</code><span>Borders and dividers</span></div>
-<div class="swatch" style="--c:#8a7180"><b>Fog</b><code>#8a7180</code><span>Comments, placeholders</span></div>
-<div class="swatch" style="--c:#6a5160"><b>Dim</b><code>#6a5160</code><span>Secondary text</span></div>
+<div class="swatch" style="--c:#725a68"><b>Fog</b><code>#725a68</code><span>Comments, placeholders</span></div>
+<div class="swatch" style="--c:#5c4452"><b>Dim</b><code>#5c4452</code><span>Secondary text</span></div>
 <div class="swatch" style="--c:#3a2430"><b>Ink</b><code>#3a2430</code><span>Main text</span></div>
 <div class="swatch" style="--c:#933f53"><b>Deep Rose</b><code>#933f53</code><span>Primary buttons, focus</span></div>
-<div class="swatch" style="--c:#a24a5f"><b>Rose</b><code>#a24a5f</code><span>Headings, accents</span></div>
+<div class="swatch" style="--c:#9e475c"><b>Rose</b><code>#9e475c</code><span>Headings, accents</span></div>
 <div class="swatch" style="--c:#8a3449"><b>Blush</b><code>#8a3449</code><span>Links, highlights</span></div>
 </div>
 

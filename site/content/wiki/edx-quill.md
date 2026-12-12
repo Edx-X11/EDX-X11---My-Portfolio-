@@ -38,7 +38,7 @@ Java is bundled with every package except the `.jar`, built with `jpackage`. Bef
 
 **Updates.** A downloaded copy checks for new versions once a day. It downloads them in the background, checks each against the release's `SHA256SUMS`, and installs when the editor closes. Copies installed through a store or a package manager leave updating to that store.
 
-**Stores.** EDX Quill is on Homebrew (`brew install --cask edx-x11/tap/edx-quill`). Listings for winget, Flathub, the Snap Store and the AUR are generated and tested by CI after each release, and are on their way. See [How I ship software](shipping.html).
+**Stores.** EDX Quill is on Homebrew (`brew install --cask edx-x11/tap/edx-quill`), and its winget listing is waiting for Microsoft's review. The Flatpak and snap come as files with each release. See [How I ship software](shipping.html).
 
 ## Links
 

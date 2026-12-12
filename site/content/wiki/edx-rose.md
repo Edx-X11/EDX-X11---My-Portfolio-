@@ -4,7 +4,7 @@ section: Projects
 order: 17
 project: edx-rose
 summary: The colour theme every project here shares.
-description: E_DX Rose: a warm, dark rose colour theme for terminals, editors, desktops, Discord and Firefox, and the design system behind these projects.
+description: E_DX Rose: a warm rose colour theme, dark or light (Rose Dawn), for terminals, editors, desktops, Discord and Firefox, and these projects' design system.
 ---
 
 E_DX Rose is a warm, dark colour palette: deep rose-black backgrounds, soft blush text and signal colours named after weather. It started as the look of the EDX Live Weather board and EDX Screen Terminal Plus, and became a theme of its own. Now it covers my apps, websites (this one included), terminal, editor, desktop and Discord.
@@ -32,9 +32,29 @@ The palette has four families. Each colour has a role, so ports stay consistent.
 - **Bloom** colours are the rose accents.
 - **Weather** colours are signal colours, named after the weather board's conditions.
 
+## Rose Dawn: the light version
+
+E_DX Rose also comes in a light version, **E_DX Rose Dawn**: soft blush backgrounds, deep plum text and rose accents, made for daytime. Every colour keeps its id and its job, and only the shade changes, so anything built on the palette's roles works in both. Every text colour is at least 4.5:1 on its background, the same check as the dark palette.
+
+<div class="palette">
+<div class="swatch" style="--c:#efe2e5"><b>Deep Night</b><code>#efe2e5</code><span>Outer frame, title bars</span></div>
+<div class="swatch" style="--c:#fbf4f5"><b>Night</b><code>#fbf4f5</code><span>Main background</span></div>
+<div class="swatch" style="--c:#f5e9ec"><b>Panel</b><code>#f5e9ec</code><span>Panels, cards, sidebars</span></div>
+<div class="swatch" style="--c:#ecd9de"><b>Raised</b><code>#ecd9de</code><span>Buttons, hover, selection</span></div>
+<div class="swatch" style="--c:#dcc0c7"><b>Border</b><code>#dcc0c7</code><span>Borders and dividers</span></div>
+<div class="swatch" style="--c:#8a7180"><b>Fog</b><code>#8a7180</code><span>Comments, placeholders</span></div>
+<div class="swatch" style="--c:#6a5160"><b>Dim</b><code>#6a5160</code><span>Secondary text</span></div>
+<div class="swatch" style="--c:#3a2430"><b>Ink</b><code>#3a2430</code><span>Main text</span></div>
+<div class="swatch" style="--c:#933f53"><b>Deep Rose</b><code>#933f53</code><span>Primary buttons, focus</span></div>
+<div class="swatch" style="--c:#a24a5f"><b>Rose</b><code>#a24a5f</code><span>Headings, accents</span></div>
+<div class="swatch" style="--c:#8a3449"><b>Blush</b><code>#8a3449</code><span>Links, highlights</span></div>
+</div>
+
+Every port comes in Rose Dawn too, as the same file with *Dawn* in its name, so both can be installed side by side. VS Code and Zed carry both themes in one install, and the Obsidian theme follows Obsidian's own light or dark mode.
+
 ## How it's built
 
-The palette lives in one `palette.json` file, and a build script generates every port and the documentation's colour tables from it, so no port drifts from the source. Each release is published as downloadable files on GitHub Releases and as an npm package, so other projects can depend on it.
+The palette, both versions of it, lives in one `palette.json` file, and a build script generates every port and the documentation's colour tables from it, so no port drifts from the source. Each release is published as downloadable files on GitHub Releases and as an npm package, so other projects can depend on it.
 
 ## Ports
 

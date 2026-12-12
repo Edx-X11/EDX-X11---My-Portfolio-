@@ -4,6 +4,7 @@ section: Projects
 order: 16
 project: gromfetch
 summary: A fast system-information tool in C for Linux and Windows.
+description: Gromfetch: a fast neofetch alternative written in C for Linux and Windows. One static binary that shows your OS, CPU, memory and every GPU.
 ---
 
 Gromfetch prints a short summary of the computer it runs on (operating system, kernel, uptime, processor, cores, memory and every graphics card) the moment a terminal opens. It's my take on Neofetch, written to start instantly.

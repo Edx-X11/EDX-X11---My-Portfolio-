@@ -116,6 +116,7 @@ def load_wiki() -> list[dict]:
         pages.append({
             "slug": f.stem, "file": f, "title": meta["title"], "section": meta["section"],
             "order": int(meta["order"]), "summary": meta["summary"], "project": meta.get("project"),
+            "description": meta.get("description") or meta["summary"],
             "html": body, "toc": [(t["id"], t["name"]) for t in md.toc_tokens],
             "updated": git_date(f),
         })
@@ -157,6 +158,7 @@ def frame(*, title: str, description: str, body: str, root: str, current: str, c
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full)}</title>
 <meta name="description" content="{esc(description)}">
+<meta name="robots" content="{"noindex" if base else "index, follow"}">
 <meta name="theme-color" content="#160c12">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="{esc(canonical)}">
@@ -286,11 +288,13 @@ def person_jsonld(projects: list[dict], base_url: str) -> str:
     data = {
         "@context": "https://schema.org",
         "@graph": [
+            {"@type": "ProfilePage", "@id": base_url + "#page", "url": base_url, "name": f"{NAME} ({HANDLE})",
+             "mainEntity": {"@id": base_url + "#me"}, "dateModified": dt.date.today().isoformat()},
             {"@type": "Person", "@id": base_url + "#me", "name": "Maddie/Matta", "alternateName": ["Maddie", "Matta", "E_DX", "Edx-X11"],
              "jobTitle": "Software developer", "url": base_url, "image": base_url + "static/img/og.png",
              "email": "mailto:" + EMAIL, "address": {"@type": "PostalAddress", "addressLocality": "Glasgow", "addressCountry": "GB"},
              "knowsAbout": ["Linux", "VRChat", "Minecraft", "Java", "Python", "C", "UdonSharp"],
-             "sameAs": [GITHUB]},
+             "sameAs": [GITHUB, "https://orcid.org/0009-0005-7074-9329"] + [p["site"] for p in projects if p.get("site")]},
             {"@type": "WebSite", "@id": base_url + "#site", "name": f"{NAME} ({HANDLE})", "url": base_url,
              "author": {"@id": base_url + "#me"}},
             {"@type": "ItemList", "name": "Projects", "itemListElement": [
@@ -501,7 +505,7 @@ def build(out: Path, base_url: str, offline: bool) -> None:
         key = "about" if page["slug"] == "about" else "wiki"
         title = page["title"]
         (out / "wiki" / f"{page['slug']}.html").write_text(frame(
-            title=title, description=page["summary"], body=wiki_page(page, pages, by_slug), root="../",
+            title=title, description=page["description"], body=wiki_page(page, pages, by_slug), root="../",
             current=key, canonical=f"{base_url}wiki/{page['slug']}.html", site_url=base_url), encoding="utf-8")
         search.append({"t": title, "u": f"wiki/{page['slug']}.html", "s": page["section"], "d": page["summary"],
                        "h": [t for _, t in page["toc"]], "x": plain_text(page["html"])[:4000]})
@@ -509,7 +513,7 @@ def build(out: Path, base_url: str, offline: bool) -> None:
 
     path = re.sub(r"^https?://[^/]+", "", base_url)
     (out / "404.html").write_text(frame(
-        title="Page not found", description="This page doesn't exist.", root="", current="",
+        title="Page not found", description="This page isn't on the portfolio of Maddie/Matta (E_DX). Go to the home page, or browse the project wiki.", root="", current="",
         canonical=base_url + "404.html", site_url=base_url, base=path, body="""
 <section class="band notfound">
   <h1>Page not found</h1>
@@ -517,10 +521,12 @@ def build(out: Path, base_url: str, offline: bool) -> None:
   <div class="actions"><a class="btn" href="index.html">Go to the home page</a><a class="btn quiet" href="wiki/index.html">Browse the wiki</a></div>
 </section>"""), encoding="utf-8")
 
-    urls = [base_url] + [f"{base_url}wiki/{p['slug']}.html" for p in pages]
+    # each page with the day it last changed (git), the home page with today, since its release numbers are live
+    today = dt.date.today().isoformat()
+    urls = [(base_url, today)] + [(f"{base_url}wiki/{p['slug']}.html", p.get("updated") or today) for p in pages]
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-        "".join(f"  <url><loc>{esc(u)}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+        "".join(f"  <url><loc>{esc(u)}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n", encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base_url}sitemap.xml\n", encoding="utf-8")
     (out / ".nojekyll").write_text("")
     print(f"Built {out}: home + {len(pages)} wiki pages, {len(projects)} projects")

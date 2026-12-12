@@ -4,6 +4,7 @@ section: Projects
 order: 10
 project: edx-quill
 summary: A document editor for Windows, macOS and Linux that reads Word files old and new.
+description: EDX Quill: a free, open-source Word and Google Docs editor for Windows, macOS and Linux. How it reads .docx and .doc, exports PDF and updates itself.
 ---
 
 EDX Quill is a free, open-source document editor. It opens Word documents (`.docx` and the old Word 97–2003 `.doc`), Google Docs, RTF, web pages, Markdown, text and JSON. It saves files Word opens, and exports PDF, web pages, Markdown and archives. It started as a small note-keeping program and grew into a full editor.

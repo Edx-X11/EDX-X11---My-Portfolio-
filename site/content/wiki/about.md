@@ -3,6 +3,7 @@ title: About me
 section: Start here
 order: 2
 summary: Who I am, what I work with and how to reach me.
+description: About Maddie/Matta (E_DX), a software developer in Glasgow building desktop apps, command-line tools and VRChat world systems. Skills and contact.
 ---
 
 I'm Maddie, also Matta, and E_DX online: a developer in Glasgow. I build open-source software around three things I use every day: Linux, VRChat and Minecraft. That covers desktop apps, command-line tools, VRChat world systems, server software and the themes that tie them together.

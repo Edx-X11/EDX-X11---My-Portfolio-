@@ -4,6 +4,7 @@ section: Projects
 order: 13
 project: edx-screen-terminal-plus
 summary: A Minecraft server panel that runs from the server folder, with a mod that brings it into the game.
+description: EDX Screen Terminal Plus: a free, open-source Minecraft server panel, with a Fabric, Quilt and NeoForge mod that brings it into the game.
 ---
 
 EDX Screen Terminal Plus is a free, open-source Minecraft server manager in two parts: a web panel you start from your server folder, and a client mod that opens the panel inside the game. Its design draws on Multicraft and Crafty Controller, and on the look of MS-DOS and early Linux consoles.

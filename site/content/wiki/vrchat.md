@@ -3,6 +3,7 @@ title: Building for VRChat
 section: Engineering
 order: 31
 summary: What VRChat's limits mean for world tools, and how my projects work within them.
+description: Building VRChat world tools with UdonSharp: loading web data safely, ownership and sync without surprises, VCC packages, and creating on Linux.
 ---
 
 VRChat worlds run scripts written in UdonSharp, a subset of C# that compiles to VRChat's Udon virtual machine. Udon is deliberately limited for safety, and many of those limits fail silently rather than with an error. These are the patterns my VRChat projects use to work within them.

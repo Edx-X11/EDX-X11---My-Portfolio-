@@ -1,0 +1,105 @@
+# The projects on the home page and in the wiki. Order here is the order on the page.
+# "release" is only a fallback: the Pages build asks GitHub for each repository's newest release.
+
+[[project]]
+slug = "edx-quill"
+name = "EDX Quill"
+repo = "Edx-X11/EDX-Quill"
+featured = true
+summary = "A document editor for Windows, macOS and Linux that opens Word files old and new and Google Docs, and exports PDF, HTML and Markdown."
+detail = "Built in Java with its own Word reader and writer, so .docx and legacy .doc files open without Microsoft Office. It saves safely, keeps a recovery copy every 30 seconds, and updates itself after checking each download's SHA-256."
+platforms = "Windows, macOS (Apple silicon and Intel), Linux"
+stack = ["Java 21", "Swing", "jpackage", "GitHub Actions"]
+licence = "MIT"
+site = "https://edx-x11.github.io/EDX-Quill/"
+image = "edx-quill"
+image_alt = "EDX Quill editing a document called Harborlight build notes, with an outline of its headings on the left."
+release = "v1.0.7"
+
+[[project]]
+slug = "edx-screen-terminal-plus"
+name = "EDX Screen Terminal Plus"
+repo = "Edx-X11/EDX-Screen-Terminal-Plus"
+featured = true
+summary = "A web control panel for Minecraft servers that runs from the server folder, with a client mod that brings the panel into the game."
+detail = "The panel is plain Node.js with no dependencies, so it runs anywhere from Windows 7 to OpenBSD. The mod supports Fabric, Quilt and NeoForge from Minecraft 1.14.4 to 26.4, and every version is tested in a real game client."
+platforms = "Windows, Linux, OpenBSD; Minecraft 1.14.4 to 26.4"
+stack = ["Node.js", "Java", "Fabric, Quilt, NeoForge", "Gradle"]
+licence = "MIT"
+site = "https://edx-x11.github.io/EDX-Screen-Terminal-Plus/"
+image = "screen-terminal"
+image_size = [1280, 750]
+image_alt = "The panel's dashboard: a running Paper server with its memory, TPS and online players."
+release = "v2.2.0"
+
+[[project]]
+slug = "edx-live-weather"
+name = "EDX Live Weather"
+repo = "Edx-X11/E_DX-s-weather-script"
+featured = true
+summary = "Live weather for VRChat worlds, installed through VCC, with matching apps for Windows and the Linux terminal."
+detail = "VRChat worlds can't hold API keys or build web addresses, so a scheduled GitHub Action publishes forecasts for 48 places to GitHub Pages and the world reads that one file. A small Cloudflare Worker answers \"My location\" and stores nothing."
+platforms = "VRChat (Unity), Windows, Linux"
+stack = ["UdonSharp (C#)", "Python", "Tauri", "Cloudflare Workers"]
+licence = "GPL-3.0"
+site = "https://edx-x11.github.io/E_DX-s-weather-script/"
+image = "live-weather"
+image_size = [1200, 890]
+image_alt = "The weather board showing light rain in Glasgow, a three-day forecast and buttons for six cities."
+image_note = "Artistic mockup drawn from the board's real layout"
+release = "weatherboard-1.0.1"
+
+[[project]]
+slug = "rbi"
+name = "RBI Archive"
+repo = "Edx-X11/rbi"
+featured = true
+summary = "A single-file command-line tool for archiving project folders, searching Minecraft seeds and checking VRChat world projects."
+detail = "No dependencies beyond Java 21. Its structure maps use Minecraft's own placement algorithm, checked against a separate implementation, and its .rbicrate bundles carry a SHA-256 for every file."
+platforms = "Windows, macOS, Linux"
+stack = ["Java 21", "Python", "GitHub Pages"]
+licence = "MIT"
+site = "https://edx-x11.github.io/rbi/"
+image = "rbi-map"
+image_svg = true
+image_alt = "A map of every structure within 700 blocks of spawn for one Minecraft seed, drawn by rbi seed map."
+release = "v2.1.6"
+
+[[project]]
+slug = "mnh"
+name = "MNH"
+repo = "Edx-X11/MNH"
+summary = "A Discord bot and web dashboard for VRChat communities: account linking, levels, welcomes, roles, moderation and music."
+platforms = "Linux server (Docker)"
+stack = ["Node.js", "SQLite", "Docker"]
+licence = "GPL-3.0"
+
+[[project]]
+slug = "arch-install-script"
+name = "E_DX's Arch Install Script"
+repo = "Edx-X11/E_DX-s-Arch-install-Script"
+summary = "A one-shot Arch Linux installer that detects the hardware and sets up KDE Plasma, gaming, VR and VRChat creation tools."
+platforms = "Arch Linux"
+stack = ["Bash", "QML", "KDE Plasma"]
+release = "v3.0"
+
+[[project]]
+slug = "gromfetch"
+name = "Gromfetch"
+repo = "Edx-X11/Gromfetch"
+summary = "A tiny system-information tool in C for Linux and Windows: one static binary, no dependencies."
+platforms = "Linux, Windows"
+stack = ["C", "CMake", "PowerShell"]
+licence = "GPL-3.0"
+release = "gromfetchv1.1"
+
+[[project]]
+slug = "edx-rose"
+name = "E_DX Rose"
+repo = "Edx-X11/E_DX-Rose"
+summary = "The dark rose colour theme behind all of these projects, with ports for terminals, editors, desktops and Discord."
+platforms = "Terminals, editors, desktops, the web"
+stack = ["JavaScript (Node.js)", "CSS"]
+licence = "MIT"
+site = "https://edx-x11.github.io/E_DX-Rose/"
+release = "v1.0.0"

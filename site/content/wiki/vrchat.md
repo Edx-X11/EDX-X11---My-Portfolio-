@@ -1,0 +1,34 @@
+---
+title: Building for VRChat
+section: Engineering
+order: 31
+summary: What VRChat's limits mean for world tools, and how my projects work within them.
+---
+
+VRChat worlds run scripts written in UdonSharp, a subset of C# that compiles to VRChat's Udon virtual machine. Udon is deliberately limited for safety, and many of those limits fail silently rather than with an error. These are the patterns my VRChat projects use to work within them.
+
+## Data from the web
+
+A world can only download text from addresses that are fixed when the world is uploaded, and by default only from a list of trusted sites. It also can't keep a secret: anything inside a world, an API key included, can be read by anyone.
+
+[EDX Live Weather](edx-live-weather.html) handles this by moving the work out of the world:
+
+- A scheduled GitHub Action calls the weather API with its key, and publishes the results as one static file on GitHub Pages, which VRChat trusts.
+- The world reads that file from a fixed address. No key ever reaches the world.
+- Features that need a live request (**My location**) degrade gracefully: if a player hasn't allowed untrusted URLs, the board picks the place in their time zone and tells them which setting would turn on precise location.
+
+## Networking without surprises
+
+In Udon, changing a synced value without owning the object does nothing, and a value isn't sent until the owner asks for it to be sent. Neither mistake produces an error. My world code follows a few rules:
+
+- **Ownership before changes.** Take ownership, change the value, then request serialisation.
+- **Late joiners see the current state.** Anything that matters lives in synced variables, not in one-off network events that people who join later never receive.
+- **No public methods by accident.** In Udon, any public method can be called by any player over the network. [RBI Archive](rbi.html)'s world checker finds methods that are exposed this way.
+
+## Packages, not copy and paste
+
+World tools reach creators as VPM packages, so the VRChat Creator Companion (and ALCOM on Linux) installs and updates them like the official SDK. The [EDX Live Weather](edx-live-weather.html) package includes a Unity editor tool that builds the board, wires up its scripts and checks the scene in one click. Creators don't have to follow a page of setup steps.
+
+## Creating on Linux
+
+My [Arch install script](arch-install-script.html) sets up the whole VRChat creation toolchain on Linux: ALCOM in place of the Windows-only Creator Companion, Unity Hub, VRCX, and SteamVR or Monado for testing in a headset.

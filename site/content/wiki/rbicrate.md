@@ -3,7 +3,7 @@ title: RBI Crate
 section: Projects
 order: 19
 project: rbicrate
-summary: The self-checking archive format that RBI Archive and EDX Quill share.
+summary: A self-verifying archive format and a desktop app to open, check and make crates.
 description: The .rbicrate file format: a ZIP-based archive whose manifest records the size and SHA-256 digest of every file, so whoever opens it can tell it arrived intact.
 ---
 
@@ -15,7 +15,11 @@ An RBI crate (`.rbicrate`) is an archive that can prove it arrived intact. It's 
 - **It describes itself.** `rbi-crate.json`, at the root, lists every file under `files/` with its size and digest.
 - **It can be checked.** A reader recomputes each digest and compares it with the manifest, so a damaged or altered file is caught.
 
-The specification is written in the same MUST/SHOULD style as other format standards, with a JSON Schema for the manifest, both under the MIT licence.
+The specification is written in the same MUST/SHOULD style as other format standards, with a JSON Schema for the manifest, both under the MIT licence. The manifest also says what kind of crate it is (a document, a project snapshot, a Minecraft backup, a theme pack, VRChat assets), so tools can show what matters for each.
+
+## The app and the library
+
+**RBI Crate** is a desktop viewer and packer for Windows, macOS and Linux, with Java built in. It opens a crate, checks every file before showing anything, and makes new crates from a folder. Files missing from a crate, and files slipped in without being listed, are both caught. The same checks are in a Java 21 library with no dependencies, in a Unity editor tool for VRChat projects, and on the [website](https://rbicrate.etworks.xyz/), which checks a crate in the browser without uploading it.
 
 ## Where it's used
 
@@ -23,4 +27,5 @@ The specification is written in the same MUST/SHOULD style as other format stand
 
 ## Links
 
-- [The specification and schema](https://github.com/Edx-X11/rbicrate)
+- [Website](https://rbicrate.etworks.xyz/)
+- [Source code, specification and schema](https://github.com/Edx-X11/rbicrate)

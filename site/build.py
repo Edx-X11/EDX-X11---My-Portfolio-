@@ -174,10 +174,13 @@ def frame(*, title: str, description: str, body: str, root: str, current: str, c
 <link rel="preload" href="{root}static/fonts/SourceSans3.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="{root}static/fonts/Gelasio.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="{root}static/site.css">
+<link rel="stylesheet" href="{root}static/edx-load.css">
+<script src="{root}static/edx-load.js"></script>
 <script>document.documentElement.classList.add("js")</script>
 <script src="{root}static/site.js" defer></script>
 {jsonld}</head>
 <body data-root="{root}">
+<div class="edx-load follow-scheme" aria-hidden="true"><img src="{root}static/edx-logo.png" width="112" height="112" alt=""><p>Maddie/Matta<span>E_DX</span></p><b><i></i></b></div>
 <a class="skip" href="#main">Skip to the content</a>
 <header class="top">
   <div class="top-in">

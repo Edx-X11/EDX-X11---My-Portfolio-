@@ -84,6 +84,7 @@ summary = "A Discord bot and web dashboard for VRChat communities: account linki
 platforms = "Linux server (Docker)"
 stack = ["Node.js", "SQLite", "Docker"]
 licence = "GPL-3.0"
+site = "https://mnh.etworks.xyz/"
 
 [[project]]
 slug = "arch-install-script"
@@ -93,6 +94,7 @@ summary = "A one-shot Arch Linux installer that detects the hardware and sets up
 platforms = "Arch Linux"
 stack = ["Bash", "QML", "KDE Plasma"]
 release = "v3.0"
+site = "https://repo.etworks.xyz/"
 
 [[project]]
 slug = "gromfetch"
@@ -103,15 +105,18 @@ platforms = "Linux, Windows"
 stack = ["C", "CMake", "PowerShell"]
 licence = "GPL-3.0"
 release = "gromfetchv1.1"
+site = "https://gromfetch.etworks.xyz/"
 
 [[project]]
 slug = "rbicrate"
 name = "RBI Crate"
 repo = "Edx-X11/rbicrate"
-summary = "The .rbicrate file format: a ZIP-based archive with a manifest recording a SHA-256 digest for every file, used by RBI Archive and EDX Quill."
-platforms = "Any (an open file format)"
-stack = ["Specification", "JSON Schema"]
+summary = "A self-verifying archive format with a desktop viewer and packer for Windows, macOS and Linux, a Java library and a Unity tool. Every file carries its SHA-256, checked when the crate opens."
+platforms = "Windows, macOS, Linux, Unity"
+stack = ["Java 21", "Swing", "jpackage", "JSON Schema"]
 licence = "MIT"
+site = "https://rbicrate.etworks.xyz/"
+release = "v1.0.0"
 
 [[project]]
 slug = "edx-rose"

@@ -35,6 +35,6 @@ EDX Screen Terminal Plus is a free, open-source Minecraft server manager in two 
 
 ## Links
 
-- [Website and live demo](https://edx-x11.github.io/EDX-Screen-Terminal-Plus/)
+- [Website and live demo](https://mc.etworks.xyz/)
 - [Source code](https://github.com/Edx-X11/EDX-Screen-Terminal-Plus)
 - [Its own wiki](https://github.com/Edx-X11/EDX-Screen-Terminal-Plus/wiki)

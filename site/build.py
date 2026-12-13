@@ -343,7 +343,7 @@ def home(projects: list[dict]) -> str:
 <section class="band" aria-labelledby="more-title">
   <div class="band-head">
     <h2 id="more-title">More projects</h2>
-    <p>Smaller tools, a community bot and the theme that ties everything together.</p>
+    <p>A VRChat video player, smaller tools, a file format, a community bot and the theme that ties everything together.</p>
   </div>
   <ul class="more">{"".join(more_row(p) for p in more)}</ul>
 </section>

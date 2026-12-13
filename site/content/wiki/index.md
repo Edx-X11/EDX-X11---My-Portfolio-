@@ -3,7 +3,7 @@ title: Wiki
 section: Start here
 order: 1
 summary: What's in this wiki and where to start.
-description: The portfolio wiki of Maddie/Matta (E_DX): in-depth pages on EDX Quill, RBI Archive, EDX Live Weather, EDX Screen Terminal Plus, MNH and more.
+description: The portfolio wiki of Maddie/Matta (E_DX): in-depth pages on EDX Quill, RBI Archive, EDX Live Weather, VideoRBI, EDX Screen Terminal Plus, MNH and more.
 ---
 
 This wiki is the long version of my portfolio. Every project has a page covering what it does, how it's built and how it reaches the people who use it. The engineering pages explain the habits these projects share.
@@ -15,10 +15,12 @@ Desktop and command-line software:
 - [EDX Quill](edx-quill.html): a document editor for Windows, macOS and Linux that reads Word files old and new.
 - [RBI Archive](rbi.html): a single-file command-line tool for project archives, Minecraft seeds and VRChat world checks.
 - [Gromfetch](gromfetch.html): a fast system-information tool in C.
+- [RBI Crate](rbicrate.html): the self-checking archive format that RBI Archive and EDX Quill share.
 
 VRChat, Minecraft and communities:
 
 - [EDX Live Weather](edx-live-weather.html): live weather for VRChat worlds, with apps for Windows and Linux.
+- [VideoRBI](videorbi.html): synced video players for VRChat worlds.
 - [EDX Screen Terminal Plus](edx-screen-terminal-plus.html): a Minecraft server panel, with a mod that brings it into the game.
 - [MNH](mnh.html): a Discord bot and website for VRChat communities.
 

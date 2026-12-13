@@ -27,12 +27,12 @@ RBI Archive (`rbi`) is a command-line tool for people who keep many small projec
 
 ## How it ships
 
-Releases are built automatically, and one command installs the tool on each system: `curl -fsSL https://edx-x11.github.io/rbi/install.sh | sh` on macOS and Linux, or `irm https://edx-x11.github.io/rbi/install.ps1 | iex` in Windows PowerShell. After that, `rbi update` keeps it current. The project website is built from the repository's wiki, with a structure map drawn by `rbi` itself.
+Releases are built automatically, and one command installs the tool on each system: `curl -fsSL https://rbi.etworks.xyz/install.sh | sh` on macOS and Linux, or `irm https://rbi.etworks.xyz/install.ps1 | iex` in Windows PowerShell. After that, `rbi update` keeps it current. The project website is built from the repository's wiki, with a structure map drawn by `rbi` itself.
 
 The repository also holds a Minecraft data pack, *Marshintine Seasons*, which recolours forests, jungles and plains into seasonal biomes.
 
 ## Links
 
-- [Website](https://edx-x11.github.io/rbi/)
+- [Website](https://rbi.etworks.xyz/)
 - [Source code](https://github.com/Edx-X11/rbi)
 - [RBI Archive's own wiki](https://github.com/Edx-X11/rbi/wiki)

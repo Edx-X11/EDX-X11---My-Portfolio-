@@ -292,12 +292,13 @@ def fetch_card(projects: list[dict]) -> str:
 
 
 def person_jsonld(projects: list[dict], base_url: str) -> str:
-    """Who this site is about, and what they make, in the form search engines read (schema.org)."""
+    """Who this site is about, and what they make, in the form search engines read (schema.org).
+    Google's ProfilePage check wants dateModified as a full date and time with a timezone, not a bare date."""
     data = {
         "@context": "https://schema.org",
         "@graph": [
             {"@type": "ProfilePage", "@id": base_url + "#page", "url": base_url, "name": f"{NAME} ({HANDLE})",
-             "mainEntity": {"@id": base_url + "#me"}, "dateModified": dt.date.today().isoformat()},
+             "mainEntity": {"@id": base_url + "#me"}, "dateModified": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")},
             {"@type": "Person", "@id": base_url + "#me", "name": "Maddie/Matta", "alternateName": ["Maddie", "Matta", "E_DX", "Edx-X11"],
              "jobTitle": "Software developer", "url": base_url, "image": base_url + "static/img/og.png",
              "email": "mailto:" + EMAIL, "address": {"@type": "PostalAddress", "addressLocality": "Glasgow", "addressCountry": "GB"},

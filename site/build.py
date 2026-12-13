@@ -291,6 +291,12 @@ def fetch_card(projects: list[dict]) -> str:
 </figure>"""
 
 
+def app_site(p: dict) -> bool:
+    """True when the project has its own *.etworks.xyz site describing it as an app (#app)."""
+    site = p.get("site") or ""
+    return site.startswith("https://") and site.endswith(".etworks.xyz/") and not site.startswith("https://maddie.")
+
+
 def person_jsonld(projects: list[dict], base_url: str) -> str:
     """Who this site is about, and what they make, in the form search engines read (schema.org).
     Google's ProfilePage check wants dateModified as a full date and time with a timezone, not a bare date."""
@@ -311,6 +317,8 @@ def person_jsonld(projects: list[dict], base_url: str) -> str:
                     "@type": "SoftwareSourceCode", "name": p["name"], "description": p["summary"],
                     "url": p.get("site") or f"https://github.com/{p['repo']}",
                     "codeRepository": f"https://github.com/{p['repo']}",
+                    # the app this code is for, by the id its own etworks.xyz site uses, so the sites join up
+                    **({"targetProduct": {"@id": p["site"] + "#app"}} if app_site(p) else {}),
                     "author": {"@id": base_url + "#me"}}}
                 for i, p in enumerate(projects)]},
         ],

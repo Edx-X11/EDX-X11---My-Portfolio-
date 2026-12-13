@@ -28,7 +28,7 @@ In Udon, changing a synced value without owning the object does nothing, and a v
 
 ## Packages, not copy and paste
 
-World tools reach creators as VPM packages, so the VRChat Creator Companion (and ALCOM on Linux) installs and updates them like the official SDK. The [EDX Live Weather](edx-live-weather.html) package includes a Unity editor tool that builds the board, wires up its scripts and checks the scene in one click. Creators don't have to follow a page of setup steps.
+World tools reach creators as VPM packages, so the VRChat Creator Companion (and ALCOM on Linux) installs and updates them like the official SDK. One listing, [vpm.etworks.xyz](https://vpm.etworks.xyz/), carries all of them: [VideoRBI](videorbi.html), its CommonRBI library and the weather board. It's rebuilt every hour from each project's own listing, so a release shows up without anyone touching it. The [EDX Live Weather](edx-live-weather.html) package includes a Unity editor tool that builds the board, wires up its scripts and checks the scene in one click. Creators don't have to follow a page of setup steps.
 
 ## Creating on Linux
 

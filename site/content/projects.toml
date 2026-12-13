@@ -14,7 +14,7 @@ licence = "MIT"
 site = "https://quill.etworks.xyz/"
 image = "edx-quill"
 image_alt = "EDX Quill editing a document called Harborlight build notes, with an outline of its headings on the left."
-release = "v1.0.7"
+release = "v1.0.12"
 
 [[project]]
 slug = "edx-screen-terminal-plus"
@@ -26,11 +26,11 @@ detail = "The panel is plain Node.js with no dependencies, so it runs anywhere f
 platforms = "Windows, Linux, OpenBSD; Minecraft 1.14.4 to 26.4"
 stack = ["Node.js", "Java", "Fabric, Quilt, NeoForge", "Gradle"]
 licence = "MIT"
-site = "https://edx-x11.github.io/EDX-Screen-Terminal-Plus/"
+site = "https://mc.etworks.xyz/"
 image = "screen-terminal"
 image_size = [1280, 750]
 image_alt = "The panel's dashboard: a running Paper server with its memory, TPS and online players."
-release = "v2.2.0"
+release = "v2.2.1"
 
 [[project]]
 slug = "edx-live-weather"
@@ -42,12 +42,12 @@ detail = "VRChat worlds can't hold API keys or build web addresses, so a schedul
 platforms = "VRChat (Unity), Windows, Linux, Chrome and Firefox"
 stack = ["UdonSharp (C#)", "Python", "Tauri", "WebExtensions", "Cloudflare Workers"]
 licence = "GPL-3.0"
-site = "https://edx-x11.github.io/E_DX-s-weather-script/"
+site = "https://weather.etworks.xyz/"
 image = "live-weather"
 image_size = [1200, 890]
 image_alt = "The weather board showing light rain in Glasgow, a three-day forecast and buttons for six cities."
 image_note = "Artistic mockup drawn from the board's real layout"
-release = "weatherboard-1.0.1"
+release = "weatherboard-1.1.2"
 
 [[project]]
 slug = "rbi"
@@ -59,11 +59,22 @@ detail = "No dependencies beyond Java 21. Its structure maps use Minecraft's own
 platforms = "Windows, macOS, Linux"
 stack = ["Java 21", "Python", "GitHub Pages"]
 licence = "MIT"
-site = "https://edx-x11.github.io/rbi/"
+site = "https://rbi.etworks.xyz/"
 image = "rbi-map"
 image_svg = true
 image_alt = "A map of every structure within 700 blocks of spawn for one Minecraft seed, drawn by rbi seed map."
-release = "v2.1.6"
+release = "v2.1.7"
+
+[[project]]
+slug = "videorbi"
+name = "VideoRBI"
+repo = "Edx-X11/VideoRBI"
+summary = "Synced video players for VRChat worlds, with playlists, queues, livestreams, AudioLink and access control, installed through VCC."
+platforms = "VRChat (Unity)"
+stack = ["UdonSharp (C#)", "Unity", "Python", "GitHub Actions"]
+licence = "MIT"
+site = "https://videorbi.etworks.xyz/"
+release = "v1.0.0"
 
 [[project]]
 slug = "mnh"
@@ -94,6 +105,15 @@ licence = "GPL-3.0"
 release = "gromfetchv1.1"
 
 [[project]]
+slug = "rbicrate"
+name = "RBI Crate"
+repo = "Edx-X11/rbicrate"
+summary = "The .rbicrate file format: a ZIP-based archive with a manifest recording a SHA-256 digest for every file, used by RBI Archive and EDX Quill."
+platforms = "Any (an open file format)"
+stack = ["Specification", "JSON Schema"]
+licence = "MIT"
+
+[[project]]
 slug = "edx-rose"
 name = "E_DX Rose"
 repo = "Edx-X11/E_DX-Rose"
@@ -101,5 +121,5 @@ summary = "The dark rose colour theme behind all of these projects, with ports f
 platforms = "Terminals, editors, desktops, the web"
 stack = ["JavaScript (Node.js)", "CSS"]
 licence = "MIT"
-site = "https://edx-x11.github.io/E_DX-Rose/"
-release = "v1.0.0"
+site = "https://rose.etworks.xyz/"
+release = "v1.0.1"

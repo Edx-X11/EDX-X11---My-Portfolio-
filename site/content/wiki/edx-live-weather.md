@@ -50,5 +50,6 @@ More on these constraints: [Building for VRChat](vrchat.html).
 
 ## Links
 
-- [Website and VCC listing](https://edx-x11.github.io/E_DX-s-weather-script/)
+- [Website](https://weather.etworks.xyz/)
+- [VCC listing](https://vpm.etworks.xyz/), with every E_DX package
 - [Source code](https://github.com/Edx-X11/E_DX-s-weather-script)

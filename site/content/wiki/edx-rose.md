@@ -66,5 +66,5 @@ This site uses the palette as its design system. Night colours make the backgrou
 
 ## Links
 
-- [Website](https://edx-x11.github.io/E_DX-Rose/)
+- [Website](https://rose.etworks.xyz/)
 - [Source code and downloads](https://github.com/Edx-X11/E_DX-Rose)

@@ -17,7 +17,7 @@ MNH is a Discord bot with a companion website, made for VRChat communities. It's
 - **VRChat status and player counts**, with alerts when VRChat has problems.
 - **Music in voice channels.** SoundCloud by default. YouTube's terms don't allow bots to play its audio, so YouTube is off unless the host turns it on.
 - **Moderation logs.**
-- **A server dashboard** on [its website](https://dash.mnh.etworks.xyz/), where admins with Manage Server change welcomes, auto roles, levels, VRChat, logs and music, and set members' XP.
+- **A server dashboard** on [its website](https://dash.mnh.etworks.xyz/), where admins with Manage Server change welcomes, auto roles, levels, VRChat, logs and music, and set members' XP. For now, the MNH I run is only for my own servers; anyone can run their own copy with the [self-hosting guide](https://github.com/Edx-X11/MNH/wiki/Self-Hosting).
 
 Admin commands are hidden from people without the matching Discord permission.
 

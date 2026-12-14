@@ -28,8 +28,13 @@ In Udon, changing a synced value without owning the object does nothing, and a v
 
 ## Packages, not copy and paste
 
-World tools reach creators as VPM packages, so the VRChat Creator Companion (and ALCOM on Linux) installs and updates them like the official SDK. One listing, [vpm.etworks.xyz](https://vpm.etworks.xyz/), carries all of them: [VideoRBI](videorbi.html), its CommonRBI library and the weather board. It's rebuilt every hour from each project's own listing, so a release shows up without anyone touching it. The [EDX Live Weather](edx-live-weather.html) package includes a Unity editor tool that builds the board, wires up its scripts and checks the scene in one click. Creators don't have to follow a page of setup steps.
+World tools reach creators as VPM packages, so the VRChat Creator Companion (and ALCOM on Linux) installs and updates them like the official SDK. One listing, [vpm.etworks.xyz](https://vpm.etworks.xyz/), carries all of them: [VideoRBI](videorbi.html), its CommonRBI library, the weather board, and the newer tools: E_DX Udon Core and E_DX Studio from [RBI Seedgen](rbi-seedgen.html), and the [EDX Days](edx-days.html), [Daily Baa](daily-baa.html) and [Terminal Arcade](edx-terminal-arcade.html) packages. It's rebuilt every hour from each project's own listing, so a release shows up without anyone touching it. The [EDX Live Weather](edx-live-weather.html) package includes a Unity editor tool that builds the board, wires up its scripts and checks the scene in one click. Creators don't have to follow a page of setup steps.
 
 ## Creating on Linux
 
 My [Arch install script](arch-install-script.html) sets up the whole VRChat creation toolchain on Linux: ALCOM in place of the Windows-only Creator Companion, Unity Hub, VRCX, and SteamVR or Monado for testing in a headset.
+
+## Shared code, tested without Unity
+
+The newer tools share one library, E_DX Udon Core, in the `RBI.Core` namespace beside CommonRBI's `RBI`. Each tool keeps its rules in a plain static class that UdonSharp and ordinary .NET can both compile. On every push, CI compiles those classes with .NET and checks them against answers from somewhere else entirely: Python's `hashlib`, numpy, Ken Perlin's reference noise, or the same test files the project's website and Python code pass. A separate check fails the build on C# that UdonSharp can't compile (generic lists, LINQ, try/catch, static fields) and on buttons wired to events that don't exist. Unity is still needed to see a board render, but the logic is proven before anything is uploaded.
+

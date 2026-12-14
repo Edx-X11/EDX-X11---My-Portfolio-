@@ -119,6 +119,46 @@ site = "https://rbicrate.etworks.xyz/"
 release = "v1.0.0"
 
 [[project]]
+slug = "rbi-seedgen"
+name = "RBI Seedgen"
+repo = "Edx-X11/seedgen"
+summary = "Minecraft seeds from any text, a seed of the day with a free API, and VRChat packages: a seed board, E_DX Udon Core and E_DX Studio."
+platforms = "Web, Java 21, VRChat (Unity)"
+stack = ["Java 21", "JavaScript", "UdonSharp", "HLSL", "GitHub Actions"]
+licence = "MIT"
+site = "https://seeds.etworks.xyz/"
+
+[[project]]
+slug = "edx-days"
+name = "EDX Days"
+repo = "Edx-X11/Calc-Days"
+summary = "Type a date the way you'd say it and count the days around it: a website, a days command, and a VRChat Days Board with seasonal switches."
+platforms = "Web, Python 3.10+, VRChat (Unity)"
+stack = ["Python", "JavaScript", "UdonSharp"]
+licence = "MIT"
+site = "https://days.etworks.xyz/"
+
+[[project]]
+slug = "daily-baa"
+name = "Daily Baa"
+repo = "Edx-X11/NumberGuessingGame"
+summary = "A daily number puzzle: find the sheep in six guesses, on the web, in the terminal, or with a whole VRChat instance."
+platforms = "Web, Python 3.10+, VRChat (Unity)"
+stack = ["Python", "JavaScript", "UdonSharp"]
+licence = "MIT"
+site = "https://guess.etworks.xyz/"
+
+[[project]]
+slug = "edx-terminal-arcade"
+name = "EDX Terminal Arcade"
+repo = "Edx-X11/edx-s-number-game"
+summary = "Small number games in a browser terminal and a real one, where my first Python game lives on, plus a VRChat arcade cabinet."
+platforms = "Web, Python 3.10+, VRChat (Unity)"
+stack = ["Python", "JavaScript", "UdonSharp"]
+licence = "MIT"
+site = "https://arcade.etworks.xyz/"
+
+[[project]]
 slug = "edx-rose"
 name = "E_DX Rose"
 repo = "Edx-X11/E_DX-Rose"

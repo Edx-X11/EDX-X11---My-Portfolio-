@@ -28,7 +28,11 @@ In Udon, changing a synced value without owning the object does nothing, and a v
 
 ## Packages, not copy and paste
 
-World tools reach creators as VPM packages, so the VRChat Creator Companion (and ALCOM on Linux) installs and updates them like the official SDK. One listing, [vpm.etworks.xyz](https://vpm.etworks.xyz/), carries all of them: [VideoRBI](videorbi.html), its CommonRBI library, the weather board, and the newer tools: E_DX Udon Core and E_DX Studio from [RBI Seedgen](rbi-seedgen.html), and the [EDX Days](edx-days.html), [Daily Baa](daily-baa.html) and [Terminal Arcade](edx-terminal-arcade.html) packages. It's rebuilt every hour from each project's own listing, so a release shows up without anyone touching it. The [EDX Live Weather](edx-live-weather.html) package includes a Unity editor tool that builds the board, wires up its scripts and checks the scene in one click. Creators don't have to follow a page of setup steps.
+World tools reach creators as VPM packages, so the VRChat Creator Companion (and ALCOM on Linux) installs and updates them like the official SDK. One listing, [vpm.etworks.xyz](https://vpm.etworks.xyz/), carries all of them: [VideoRBI](videorbi.html), its CommonRBI library, the weather board, and the newer tools from [RBI Seedgen](rbi-seedgen.html) (Udon Core, Studio, Atmos weather, BaaBucks and the World Kit and World Tools taken from my own cosy world), and the [EDX Days](edx-days.html), [Daily Baa](daily-baa.html) and [Terminal Arcade](edx-terminal-arcade.html) packages. It's rebuilt every hour from each project's own listing, so a release shows up without anyone touching it. The [EDX Live Weather](edx-live-weather.html) package includes a Unity editor tool that builds the board, wires up its scripts and checks the scene in one click. Creators don't have to follow a page of setup steps.
+
+## From one world to every world
+
+My cosy world grew its tools one pass at a time, as scripts written for that one scene. The best of them now live in packages. The door teleporter, Welcome Guide, guestbook, mirror switch, tip jar, supporters board, gacha and room builder were each pulled out and given settings in place of names baked into one scene. Each also gained the features it was missing: remembered choices, a pity timer, local time zones, LODs. The original world keeps working untouched. Its currency, BaaBucks, is shared rather than replaced, because the new wallet reads and writes the same saved key the old gacha does.
 
 ## Creating on Linux
 

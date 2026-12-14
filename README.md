@@ -1,4 +1,14 @@
-# Maddie/Matta (E_DX): portfolio and wiki
+<p align="center"><img src="site/static/edx-logo.png" alt="E_DX logo" width="96"></p>
+
+<h1 align="center">Maddie/Matta (E_DX): portfolio and wiki</h1>
+
+<p align="center">The projects I build and maintain, and a wiki with the long version of each one.<br>Themed with <a href="https://github.com/Edx-X11/E_DX-Rose">E_DX Rose</a>.</p>
+
+<p align="center">
+<a href="https://github.com/Edx-X11/EDX-X11---My-Portfolio-/actions/workflows/pages.yml"><img alt="Website" src="https://img.shields.io/github/actions/workflow/status/Edx-X11/EDX-X11---My-Portfolio-/pages.yml?branch=main&style=for-the-badge&labelColor=160c12&color=8fd6a5&label=website"></a>
+<a href="https://maddie.etworks.xyz/"><img alt="Live site" src="https://img.shields.io/badge/live-maddie.etworks.xyz-e7a3ad?style=for-the-badge&labelColor=160c12"></a>
+<a href="https://github.com/Edx-X11/EDX-X11---My-Portfolio-/wiki"><img alt="Wiki" src="https://img.shields.io/badge/wiki-read%20me-f3c1c9?style=for-the-badge&labelColor=160c12"></a>
+</p>
 
 My portfolio website: the projects I build and maintain, and a wiki with the long version of each one. It's themed with [E_DX Rose](https://github.com/Edx-X11/E_DX-Rose).
 

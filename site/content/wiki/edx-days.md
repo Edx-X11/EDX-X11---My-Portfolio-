@@ -15,4 +15,4 @@ EDX Days began as a script that read dates written in words. It now reads them t
 
 The Python package, the website and the VRChat code all pass the same answer file. The world code alone is checked about 316,000 times on every push, including Easter for every year from 1583 to 3000.
 
-- [Website](https://days.etworks.xyz/) · [Source](https://github.com/Edx-X11/Calc-Days) · [VRChat wiki](https://github.com/Edx-X11/Calc-Days/wiki/VRChat)
+- [Website](https://days.etworks.xyz/) · [Source](https://github.com/Edx-X11/EDX-Days) · [VRChat wiki](https://github.com/Edx-X11/EDX-Days/wiki/VRChat)

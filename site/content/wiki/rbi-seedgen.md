@@ -37,5 +37,5 @@ The Java library, the website's JavaScript and the UdonSharp code are tested aga
 
 ## Links
 
-- [Website](https://seeds.etworks.xyz/) and [source](https://github.com/Edx-X11/seedgen)
-- Wiki: [Udon Core](https://github.com/Edx-X11/seedgen/wiki/Udon-Core), [Studio](https://github.com/Edx-X11/seedgen/wiki/Studio), [Seed Board](https://github.com/Edx-X11/seedgen/wiki/Seed-Board), [Atmos](https://github.com/Edx-X11/seedgen/wiki/Atmos), [BaaBucks](https://github.com/Edx-X11/seedgen/wiki/BaaBucks), [World Kit](https://github.com/Edx-X11/seedgen/wiki/World-Kit), [World Tools](https://github.com/Edx-X11/seedgen/wiki/World-Tools)
+- [Website](https://seeds.etworks.xyz/) and [source](https://github.com/Edx-X11/RBI-Seedgen)
+- Wiki: [Udon Core](https://github.com/Edx-X11/RBI-Seedgen/wiki/Udon-Core), [Studio](https://github.com/Edx-X11/RBI-Seedgen/wiki/Studio), [Seed Board](https://github.com/Edx-X11/RBI-Seedgen/wiki/Seed-Board), [Atmos](https://github.com/Edx-X11/RBI-Seedgen/wiki/Atmos), [BaaBucks](https://github.com/Edx-X11/RBI-Seedgen/wiki/BaaBucks), [World Kit](https://github.com/Edx-X11/RBI-Seedgen/wiki/World-Kit), [World Tools](https://github.com/Edx-X11/RBI-Seedgen/wiki/World-Tools)

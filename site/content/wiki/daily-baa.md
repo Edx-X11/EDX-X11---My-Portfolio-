@@ -15,4 +15,4 @@ A sheep is hiding in a field numbered 1 to 100. You get six guesses, and every g
 
 It grew out of my first guessing game. The VRChat field is tested against 400 days of the website's sheep and 400 whole games played by the Python version.
 
-- [Play](https://guess.etworks.xyz/) · [Source](https://github.com/Edx-X11/NumberGuessingGame) · [VRChat wiki](https://github.com/Edx-X11/NumberGuessingGame/wiki/VRChat)
+- [Play](https://guess.etworks.xyz/) · [Source](https://github.com/Edx-X11/Daily-Baa) · [VRChat wiki](https://github.com/Edx-X11/Daily-Baa/wiki/VRChat)

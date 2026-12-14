@@ -16,4 +16,4 @@ EDX's Terminal Number Game was one of the first things I wrote in Python: guess 
 
 Play it in a terminal in your [browser](https://arcade.etworks.xyz/), or in a real one with Python. In VRChat, an Arcade Cabinet with a scanline screen runs the same games for a whole room, and saves each player's bests.
 
-- [Play](https://arcade.etworks.xyz/) · [Source](https://github.com/Edx-X11/edx-s-number-game) · [VRChat wiki](https://github.com/Edx-X11/edx-s-number-game/wiki/VRChat)
+- [Play](https://arcade.etworks.xyz/) · [Source](https://github.com/Edx-X11/EDX-Terminal-Arcade) · [VRChat wiki](https://github.com/Edx-X11/EDX-Terminal-Arcade/wiki/VRChat)

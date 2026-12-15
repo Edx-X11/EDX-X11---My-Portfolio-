@@ -122,11 +122,21 @@ release = "v1.0.0"
 slug = "rbi-seedgen"
 name = "RBI Seedgen"
 repo = "Edx-X11/RBI-Seedgen"
-summary = "Minecraft seeds from any text, a seed of the day with a free API, and VRChat packages: a seed board, E_DX Udon Core and E_DX Studio."
+summary = "Minecraft seeds from any text, a seed of the day with a free API, and ten VRChat packages: weather and day-night, a neon city, weathering, block worlds, a currency and a whole world kit."
 platforms = "Web, Java 21, VRChat (Unity)"
 stack = ["Java 21", "JavaScript", "UdonSharp", "HLSL", "GitHub Actions"]
 licence = "MIT"
 site = "https://seeds.etworks.xyz/"
+
+[[project]]
+slug = "rbi-unx-worldtools"
+name = "RBI UnX WorldTools"
+repo = "Edx-X11/RBI-UnX-WorldTools"
+summary = "Retro rooms and rainy cities for VRChat worlds, made for the Rainy Tower flat: CRTs that play the video, a lava lamp, rainy glass and more."
+platforms = "VRChat (Unity), PC and Quest"
+stack = ["UdonSharp", "HLSL", "C#", "GitHub Actions"]
+licence = "MIT"
+site = "https://unx.etworks.xyz/"
 
 [[project]]
 slug = "edx-days"

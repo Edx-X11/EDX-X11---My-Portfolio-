@@ -4,7 +4,7 @@ section: Projects
 order: 21
 project: rbi-unx-worldtools
 summary: Retro rooms and rainy cities for VRChat worlds, made for the Rainy Tower flat.
-description: RBI UnX WorldTools is a set of Unity packages for VRChat worlds, starting with RBI UnX Room, the retro Y2K bedroom props for my next world, the Rainy Tower flat.
+description: RBI UnX WorldTools is a set of Unity packages for VRChat worlds, for my next world, the Rainy Tower flat: RBI UnX Room for the retro Y2K bedroom, and RBI UnX City for the rainy city outside its window.
 ---
 
 RBI UnX WorldTools is where the props and tools for my next VRChat world live. The world is the **Rainy Tower flat**: a Y2K bedroom high in a Scottish tower block, on a rainy night, looking down the hill to the river. Everything is built to drop into any world, though.
@@ -20,7 +20,16 @@ RBI UnX WorldTools is where the props and tools for my next VRChat world live. T
 - **Blinds** that dim the window light, see-through **Y2K plastic**, **rainy window glass** for Quest and a refraction version for PC, and a **holo panel** for UI.
 - **Night room lighting** sets the scene up the way my bake guide says, in one click.
 
-Every tool is a button in the RBI Hub inside Unity. The packages build on RBI Seedgen's Udon Core and Atmos, and the VCC listing carries them, so one listing installs everything.
+## RBI UnX City
+
+- **A tower stacker** builds deck-access towers with their walkways, brick tenements with chimney pots, and low-rise shops, floor by floor, with seeded lit windows.
+- **Cables and fairy lights** hang between any posts with a real sag, and the bulbs twinkle, a whole string in one draw.
+- **A cut-out skyline** in four layers fades into the night haze, with windows switching on through the evening.
+- **A neon river** turns the lights on the far bank into long broken streaks on the water, without reflection probes, so it runs on Quest.
+- **A viaduct train** crosses on the server clock, so everyone sees the same train, with a blue spark from the wire.
+- **The roof beacon, a lit water tank, flickering signs** and a switch that swaps the view between the river, the neon street and the hill for everyone.
+
+Every tool is a button in the RBI Hub inside Unity. UnX Room builds on RBI Seedgen's Udon Core and Atmos, UnX City uses Atmos and Weathered when they're there, and the VCC listing carries them, so one listing installs everything.
 
 ## Links
 

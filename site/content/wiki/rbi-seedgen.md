@@ -4,7 +4,7 @@ section: Projects
 order: 20
 project: rbi-seedgen
 summary: Minecraft seeds from any text, a seed of the day, and VRChat building blocks.
-description: RBI Seedgen makes Minecraft Java Edition seeds from any text, publishes a free seed of the day, and ships eight packages for VRChat worlds, from shared Udon code to weather, a currency, a neon city and a whole world kit.
+description: RBI Seedgen makes Minecraft Java Edition seeds from any text, publishes a free seed of the day, and ships nine packages for VRChat worlds, from shared Udon code to weather, a currency, a neon city, weathering and a whole world kit.
 ---
 
 RBI Seedgen started as a small Minecraft seed generator and is now three things that share one set of rules.
@@ -25,6 +25,7 @@ The [website](https://seeds.etworks.xyz/) turns any text into the seed Minecraft
   - the Baa Gacha, with odds you set, a pity timer, duplicate refunds and a collection
   - shop items to buy, and daily visit streaks
 - **RBI Punked** builds a rainy neon city: windows with a whole room behind each one, lights that come on through the evening, holographic ad pillars everyone sees in sync, neon signs bent from any words, and a wet street that mirrors it all.
+- **RBI Weathered** ages a world: paint that chips off edges, rust and its streaks, grime, plaster peeling off brick and faded enamel, all on one Age slider that an in-world controller moves for everyone. Its Workshop is a build mode where players arrange furniture on a grid, saved between visits.
 - **RBI World Kit** is 27 pieces taken out of my cosy world and reworked for any world:
   - doors with a fade, a Welcome Guide with Night Mode, and a guestbook that shows times in each visitor's own time zone
   - mirrors that pause when you leave, a tip jar and a live supporters board for VRChat's creator economy
@@ -39,4 +40,4 @@ The Java library, the website's JavaScript and the UdonSharp code are tested aga
 ## Links
 
 - [Website](https://seeds.etworks.xyz/) and [source](https://github.com/Edx-X11/RBI-Seedgen)
-- Wiki: [Udon Core](https://github.com/Edx-X11/RBI-Seedgen/wiki/Udon-Core), [Studio](https://github.com/Edx-X11/RBI-Seedgen/wiki/Studio), [Seed Board](https://github.com/Edx-X11/RBI-Seedgen/wiki/Seed-Board), [Atmos](https://github.com/Edx-X11/RBI-Seedgen/wiki/Atmos), [BaaBucks](https://github.com/Edx-X11/RBI-Seedgen/wiki/BaaBucks), [Punked](https://github.com/Edx-X11/RBI-Seedgen/wiki/Punked), [World Kit](https://github.com/Edx-X11/RBI-Seedgen/wiki/World-Kit), [World Tools](https://github.com/Edx-X11/RBI-Seedgen/wiki/World-Tools)
+- Wiki: [Udon Core](https://github.com/Edx-X11/RBI-Seedgen/wiki/Udon-Core), [Studio](https://github.com/Edx-X11/RBI-Seedgen/wiki/Studio), [Seed Board](https://github.com/Edx-X11/RBI-Seedgen/wiki/Seed-Board), [Atmos](https://github.com/Edx-X11/RBI-Seedgen/wiki/Atmos), [BaaBucks](https://github.com/Edx-X11/RBI-Seedgen/wiki/BaaBucks), [Punked](https://github.com/Edx-X11/RBI-Seedgen/wiki/Punked), [Weathered](https://github.com/Edx-X11/RBI-Seedgen/wiki/Weathered), [World Kit](https://github.com/Edx-X11/RBI-Seedgen/wiki/World-Kit), [World Tools](https://github.com/Edx-X11/RBI-Seedgen/wiki/World-Tools)

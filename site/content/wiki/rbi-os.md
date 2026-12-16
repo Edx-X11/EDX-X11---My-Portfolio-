@@ -56,8 +56,11 @@ For RBI OS as a whole: a desktop operating system on CachyOS and Arch, with the 
 its boot menu as a diagnostics tool, and E_DX's desktop and apps. The desktop parts have started:
 [RBiPlaneDE](rbiplanede.html) (the look), [RB-Term](rb-term.html) (the terminal, which can talk to the RBI Kernel
 over its serial port), [RB-Files](rb-files.html) (the file manager), and the [RBI packages](rbi-packages.html)
-repository that installs them all with `sudo pacman -S rbi-desktop`. The installer and the linux-rbios kernel aren't
-started yet.
+repository that installs them all with `sudo pacman -S rbi-desktop`. They come together in **RBI OS live**, a preview
+ISO: it boots straight into KDE Plasma dressed in RBiPlaneDE (with its dynamic wallpaper), with RB-Term, RB-Files and
+the RBI apps, and an **Install RBI OS** icon that runs E_DX's Arch install script. CI builds it with archiso and boots it
+in QEMU on BIOS and UEFI until the desktop draws. It runs Arch's own kernel for now: linux-rbios, CachyOS's
+repositories and a Calamares installer come later.
 
 ## Links
 

@@ -138,6 +138,42 @@ stack = ["RBIScript", "x86-64 assembly", "Limine", "QEMU", "GitHub Actions"]
 licence = "MIT"
 
 [[project]]
+slug = "rbiplanede"
+name = "RBiPlaneDE"
+repo = "Edx-X11/RBiPlaneDE"
+summary = "Rose glass for KDE Plasma 6, and the desktop of RBI OS: Global Themes for night and day, a blurred glass Plasma style, Aero-style window frames, a full Rose icon pack, five original wallpapers with a dynamic one, a login screen and a boot splash."
+platforms = "Linux with KDE Plasma 6"
+stack = ["Python", "SVG", "QML", "KDE Plasma", "GitHub Actions"]
+licence = "MIT"
+
+[[project]]
+slug = "rb-term"
+name = "RB-Term"
+repo = "Edx-X11/-RB-Term"
+summary = "A terminal for Linux, Windows and the RBI Kernel: tabs and splits, a drop-down mode, glass, and profiles for your shell, RBIScript and the RBI Kernel's serial console."
+platforms = "Linux, Windows"
+stack = ["C++20", "Qt 6", "libvterm", "ConPTY", "GitHub Actions"]
+licence = "MIT"
+
+[[project]]
+slug = "rb-files"
+name = "RB-Files"
+repo = "Edx-X11/RB-Files"
+summary = "A file manager for Linux, Windows and RBI OS that checks .rbicrate archives as you select them, knows RBI's own files and opens RB-Term where you are."
+platforms = "Linux, Windows"
+stack = ["C++20", "Qt 6", "GitHub Actions"]
+licence = "MIT"
+
+[[project]]
+slug = "rbi-packages"
+name = "RBI packages"
+repo = "Edx-X11/rbi-packages"
+summary = "A pacman repository for Arch Linux and CachyOS with everything RBI, built every day from each project's latest release and tested by installing it on a fresh Arch."
+platforms = "Arch Linux, CachyOS"
+stack = ["PKGBUILD", "pacman", "Python", "GitHub Actions"]
+licence = "MIT"
+
+[[project]]
 slug = "rbi-seedgen"
 name = "RBI Seedgen"
 repo = "Edx-X11/RBI-Seedgen"

@@ -52,8 +52,11 @@ GPL code is never copied in.
 For the kernel, one QEMU-tested step at a time: user mode with its own page tables and an ELF loader, a kernel
 heap, a scheduler, a RAM disk, then PCI and NVMe storage.
 
-For RBI OS as a whole: a desktop operating system on CachyOS and Arch, with the linux-rbios kernel, the RBiPlaneDE
-desktop, E_DX's apps, and the RBI Kernel in its boot menu as a diagnostics tool. That part is planned and not
+For RBI OS as a whole: a desktop operating system on CachyOS and Arch, with the linux-rbios kernel, the RBI Kernel in
+its boot menu as a diagnostics tool, and E_DX's desktop and apps. The desktop parts have started:
+[RBiPlaneDE](rbiplanede.html) (the look), [RB-Term](rb-term.html) (the terminal, which can talk to the RBI Kernel
+over its serial port), [RB-Files](rb-files.html) (the file manager), and the [RBI packages](rbi-packages.html)
+repository that installs them all with `sudo pacman -S rbi-desktop`. The installer and the linux-rbios kernel aren't
 started yet.
 
 ## Links

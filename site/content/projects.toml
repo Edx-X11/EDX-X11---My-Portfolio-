@@ -129,6 +129,15 @@ licence = "MIT"
 site = "https://script.etworks.xyz/"
 
 [[project]]
+slug = "rbi-os"
+name = "RBI OS"
+repo = "Edx-X11/RBI-OS-"
+summary = "The RBI Kernel: a kernel written in RBIScript that boots on UEFI and BIOS PCs through Limine, with an E_DX Rose screen, a UK keyboard, a page allocator and the rbi> shell. The CachyOS-based RBI OS desktop is planned."
+platforms = "x86-64 PCs and virtual machines (UEFI or BIOS)"
+stack = ["RBIScript", "x86-64 assembly", "Limine", "QEMU", "GitHub Actions"]
+licence = "MIT"
+
+[[project]]
 slug = "rbi-seedgen"
 name = "RBI Seedgen"
 repo = "Edx-X11/RBI-Seedgen"

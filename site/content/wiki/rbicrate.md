@@ -23,7 +23,7 @@ The specification is written in the same MUST/SHOULD style as other format stand
 
 ## Where it's used
 
-[RBI Archive](rbi.html) packs project folders into crates and checks them. [EDX Quill](edx-quill.html) exports a document as a crate holding three copies of it (a Word file, a JSON copy with every detail, and plain text), so the person receiving it can open whichever suits them and can tell it wasn't changed on the way.
+[RBI Archive](rbi.html) packs project folders into crates and checks them. [EDX Quill](edx-quill.html) exports a document as a crate holding three copies of it (a Word file, a JSON copy with every detail, and plain text), so the person receiving it can open whichever suits them and can tell it wasn't changed on the way. [RBIScript](rbiscript.html) scripts can pack, verify and unpack crates with `rbi.crate`.
 
 ## Links
 

@@ -119,6 +119,16 @@ site = "https://rbicrate.etworks.xyz/"
 release = "v1.0.0"
 
 [[project]]
+slug = "rbiscript"
+name = "RBIScript"
+repo = "Edx-X11/RBIScript"
+summary = "A scripting language for installers, system tools and automation: Python's ease, C# and Java's structure, shell commands that fail safely, and .rbicrate, weather and E_DX Rose built in."
+platforms = "Linux, Windows, macOS (Java 21)"
+stack = ["Java 21", "Python", "TextMate grammar", "GitHub Actions"]
+licence = "MIT"
+site = "https://script.etworks.xyz/"
+
+[[project]]
 slug = "rbi-seedgen"
 name = "RBI Seedgen"
 repo = "Edx-X11/RBI-Seedgen"

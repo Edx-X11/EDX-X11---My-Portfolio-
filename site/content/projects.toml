@@ -33,6 +33,21 @@ image_alt = "RBI Terrain shaping a made-up Highland landscape, with a sandy hill
 release = "v0.2.0"
 
 [[project]]
+slug = "edx-player"
+name = "EDX Player"
+repo = "Edx-X11/EDX-Player"
+summary = "Music, videos, radio, podcasts, YouTube, Spotify and torrents in one player, with a mixer, visualisers and themes written in RBIScript."
+detail = "One small Go program with no dependencies runs the player on computers and inside the Android and iPhone apps. Two decks blend songs into each other, MilkDrop draws to the beat, and VRChat can show what's playing in a chat bubble."
+platforms = "Windows, macOS, Linux, FreeBSD, Android, iPhone, web"
+stack = ["Go", "JavaScript", "RBIScript", "Java", "Swift", "GitHub Actions"]
+licence = "MIT"
+site = "https://edx-x11.github.io/EDX-Player/"
+image = "edx-player"
+image_size = [1280, 800]
+image_alt = "EDX Player with a library on the left, a MilkDrop visualiser, a queue, and a coloured waveform along the bottom."
+release = "v0.4.0"
+
+[[project]]
 slug = "edx-screen-terminal-plus"
 name = "EDX Screen Terminal Plus"
 repo = "Edx-X11/EDX-Screen-Terminal-Plus"

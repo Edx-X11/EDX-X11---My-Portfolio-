@@ -17,6 +17,22 @@ image_alt = "EDX Quill editing a document called Harborlight build notes, with a
 release = "v1.0.12"
 
 [[project]]
+slug = "rbi-terrain"
+name = "RBI Terrain"
+repo = "Edx-X11/RBI-Terrain"
+featured = true
+summary = "A terrain editor for real and made-up places that exports to Minecraft, Unity, Unreal, Godot, Blender and 3D printers."
+detail = "It fetches hills, roads and buildings from open map data, or makes land up and weathers it with simulated rain. The 3D view is drawn entirely by the processor, so the same small program runs from Windows 7 to FreeBSD with no graphics card."
+platforms = "Windows 7 to 11, macOS, Linux, FreeBSD"
+stack = ["Java 8", "Swing", "OpenStreetMap", "GitHub Actions"]
+licence = "MIT"
+site = "https://terrain.etworks.xyz/"
+image = "rbi-terrain"
+image_size = [1280, 781]
+image_alt = "RBI Terrain shaping a made-up Highland landscape, with a sandy hill being raised out of a loch."
+release = "v0.2.0"
+
+[[project]]
 slug = "edx-screen-terminal-plus"
 name = "EDX Screen Terminal Plus"
 repo = "Edx-X11/EDX-Screen-Terminal-Plus"

@@ -14,6 +14,7 @@ Desktop and command-line software:
 
 - [EDX Quill](edx-quill.html): a document editor for Windows, macOS and Linux that reads Word files old and new.
 - [RBI Terrain](rbi-terrain.html): a terrain editor for real and made-up places, with exports for games, 3D tools and printers.
+- [Thistledown](thistledown.html): a chat app with no server of its own, with IRC, Matrix, XMPP and Twitch chat in the same window.
 - [RBI Archive](rbi.html): a single-file command-line tool for project archives, Minecraft seeds and VRChat world checks.
 - [Gromfetch](gromfetch.html): a fast system-information tool in C.
 - [RBI Crate](rbicrate.html): a self-verifying archive format, with a desktop app to open, check and make crates.

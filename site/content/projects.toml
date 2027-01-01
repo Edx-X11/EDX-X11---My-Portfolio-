@@ -21,7 +21,7 @@ slug = "rbi-terrain"
 name = "RBI Terrain"
 repo = "Edx-X11/RBI-Terrain"
 featured = true
-summary = "A terrain editor for real and made-up places that exports to Minecraft, Unity, Unreal, Godot, Blender and 3D printers."
+summary = "A terrain editor for real and made-up places that exports to Minecraft, Unity, Unreal, Godot, Roblox, Blender and 3D printers."
 detail = "It fetches hills, roads and buildings from open map data, or makes land up and weathers it with simulated rain. The 3D view is drawn entirely by the processor, so the same small program runs from Windows 7 to FreeBSD with no graphics card."
 platforms = "Windows 7 to 11, macOS, Linux, FreeBSD"
 stack = ["Java 8", "Swing", "OpenStreetMap", "GitHub Actions"]
@@ -30,7 +30,7 @@ site = "https://terrain.etworks.xyz/"
 image = "rbi-terrain"
 image_size = [1280, 781]
 image_alt = "RBI Terrain shaping a made-up Highland landscape, with a sandy hill being raised out of a loch."
-release = "v0.2.0"
+release = "v0.6.0"
 
 [[project]]
 slug = "edx-screen-terminal-plus"
@@ -116,11 +116,11 @@ site = "https://repo.etworks.xyz/"
 slug = "gromfetch"
 name = "Gromfetch"
 repo = "Edx-X11/Gromfetch"
-summary = "A tiny system-information tool in C for Linux and Windows: one static binary, no dependencies."
-platforms = "Linux, Windows"
+summary = "A tiny system-information tool in C for Linux, macOS and Windows: one small program, no dependencies."
+platforms = "Linux, macOS, Windows"
 stack = ["C", "CMake", "PowerShell"]
 licence = "GPL-3.0"
-release = "gromfetchv1.1"
+release = "gromfetchv1.2"
 site = "https://gromfetch.etworks.xyz/"
 
 [[project]]
@@ -166,8 +166,8 @@ licence = "MIT"
 slug = "rb-term"
 name = "RB-Term"
 repo = "Edx-X11/-RB-Term"
-summary = "A terminal for Linux, Windows and the RBI Kernel: tabs and splits, a drop-down mode, glass, and profiles for your shell, RBIScript and the RBI Kernel's serial console."
-platforms = "Linux, Windows"
+summary = "A terminal for Linux, Windows, macOS and the RBI Kernel: tabs and splits, a drop-down mode, glass, and profiles for your shell, RBIScript and the RBI Kernel's serial console."
+platforms = "Linux, macOS, Windows"
 stack = ["C++20", "Qt 6", "libvterm", "ConPTY", "GitHub Actions"]
 licence = "MIT"
 

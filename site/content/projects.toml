@@ -33,6 +33,21 @@ image_alt = "RBI Terrain shaping a made-up Highland landscape, with a sandy hill
 release = "v0.6.0"
 
 [[project]]
+slug = "thistledown"
+name = "Thistledown"
+repo = "Edx-X11/Thistledown"
+summary = "A chat app with no server of its own: spaces, calls and files go straight between friends, with IRC, Matrix, XMPP and Twitch chat in the same window."
+detail = "Everyone in a space keeps its history, and devices swap what they've missed when they meet. Messages are signed and encrypted, calls and files go directly from device to device, and themes and bots are written in RBIScript."
+platforms = "Windows, macOS, Linux, FreeBSD, web"
+stack = ["Go", "JavaScript", "WebRTC", "RBIScript", "GitHub Actions"]
+licence = "MPL-2.0"
+site = "https://edx-x11.github.io/Thistledown/"
+image = "thistledown"
+image_size = [1280, 798]
+image_alt = "A space in Thistledown with its channels on the left, a conversation in the middle and the people on the right."
+release = "v0.4.1"
+
+[[project]]
 slug = "edx-screen-terminal-plus"
 name = "EDX Screen Terminal Plus"
 repo = "Edx-X11/EDX-Screen-Terminal-Plus"

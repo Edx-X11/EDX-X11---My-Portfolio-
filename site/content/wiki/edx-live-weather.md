@@ -3,11 +3,11 @@ title: EDX Live Weather
 section: Projects
 order: 12
 project: edx-live-weather
-summary: Live weather for VRChat worlds, with matching apps for Windows and the Linux terminal.
-description: EDX Live Weather: a free live weather board for VRChat worlds (VCC package), with matching apps for Windows, Linux, Chrome and Firefox.
+summary: Live weather for VRChat worlds, with matching apps for Windows, Mac and the Linux terminal.
+description: EDX Live Weather: a free live weather board for VRChat worlds (VCC package), with matching apps for Windows, macOS, Linux, Chrome and Firefox.
 ---
 
-EDX Live Weather puts a live weather board into VRChat worlds, and the same board on a Windows desktop, in a Linux terminal and in the browser toolbar. It began as a small Python weather checker and is now a VRChat package that world creators add through VCC.
+EDX Live Weather puts a live weather board into VRChat worlds, and the same board on a Windows or Mac desktop, in a Linux terminal and in the browser toolbar. It began as a small Python weather checker and is now a VRChat package that world creators add through VCC.
 
 ## What it does
 
@@ -34,6 +34,7 @@ So the work happens outside the world. Every 30 minutes, a GitHub Action fetches
 |---|---|
 | VRChat board | UdonSharp, with a Unity editor tool that builds the board in one click |
 | Windows app | Tauri, as an installer (`.exe`, `.msi`) or a portable app |
+| Mac app | The same Tauri app, as one disk image for Apple silicon and Intel |
 | Linux app | the same board drawn in the terminal |
 | Browser extension | the board in a toolbar popup for Chrome and Firefox, with the temperature on the button |
 | Data and location | GitHub Actions, GitHub Pages, a Cloudflare Worker |
@@ -42,7 +43,7 @@ So the work happens outside the world. Every 30 minutes, a GitHub Action fetches
 
 The board is a VPM package, `com.edx-x11.weatherboard`, so VCC and ALCOM install and update it like any other VRChat package. The package zip is byte-for-byte reproducible, so its checksum only changes when the package does. Every change is built for all three platforms by GitHub Actions, and releases include a `SHA256SUMS` file. The project is GPL-3.0.
 
-The browser extension is built from the same page as the Windows app, so there's still only one board to maintain. It asks for no website access, only storage and a timer, and its security policy only lets it reach the three weather services. In Firefox, **My location** is an optional permission that Firefox asks for on first use. CI loads the extension into a real Chromium against the live services, and runs Mozilla's add-on checks on the Firefox version.
+The browser extension is built from the same page as the Windows and Mac apps, so there's still only one board to maintain. It asks for no website access, only storage and a timer, and its security policy only lets it reach the three weather services. In Firefox, **My location** is an optional permission that Firefox asks for on first use. CI loads the extension into a real Chromium against the live services, and runs Mozilla's add-on checks on the Firefox version.
 
 The same data also appears in the terminal through [`rbi weather`](rbi.html).
 

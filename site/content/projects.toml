@@ -8,13 +8,13 @@ repo = "Edx-X11/EDX-Quill"
 featured = true
 summary = "A document editor for Windows, macOS and Linux that opens Word files old and new and Google Docs, and exports PDF, HTML and Markdown."
 detail = "Built in Java with its own Word reader and writer, so .docx and legacy .doc files open without Microsoft Office. It saves safely, keeps a recovery copy every 30 seconds, and updates itself after checking each download's SHA-256."
-platforms = "Windows, macOS (Apple silicon and Intel), Linux"
+platforms = "Windows, macOS (Apple silicon and Intel), Linux (PC and ARM)"
 stack = ["Java 21", "Swing", "jpackage", "GitHub Actions"]
 licence = "MIT"
 site = "https://quill.etworks.xyz/"
 image = "edx-quill"
 image_alt = "EDX Quill editing a document called Harborlight build notes, with an outline of its headings on the left."
-release = "v1.0.12"
+release = "v1.1.19"
 
 [[project]]
 slug = "rbi-terrain"
@@ -68,9 +68,9 @@ slug = "edx-live-weather"
 name = "EDX Live Weather"
 repo = "Edx-X11/E_DX-s-weather-script"
 featured = true
-summary = "Live weather for VRChat worlds, installed through VCC, with matching apps for Windows, the Linux terminal and the browser toolbar."
+summary = "Live weather for VRChat worlds, installed through VCC, with matching apps for Windows, Mac, the Linux terminal and the browser toolbar."
 detail = "VRChat worlds can't hold API keys or build web addresses, so a scheduled GitHub Action publishes forecasts for 48 places to GitHub Pages and the world reads that one file. A small Cloudflare Worker answers \"My location\" and stores nothing."
-platforms = "VRChat (Unity), Windows, Linux, Chrome and Firefox"
+platforms = "VRChat (Unity), Windows, macOS, Linux, Chrome and Firefox"
 stack = ["UdonSharp (C#)", "Python", "Tauri", "WebExtensions", "Cloudflare Workers"]
 licence = "GPL-3.0"
 site = "https://weather.etworks.xyz/"
